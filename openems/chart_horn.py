@@ -5,8 +5,8 @@ Simulating the CHART horn with openEMS
 Based on "Horn Antenna Tutorial with Coaxial Pin Feed"
 Original source: https://github.com/thliebig/openEMS/blob/master/python/Tutorials/Horn_Antenna.py
 Original copyright: (c) 2025 Thorsten Liebig <thorsten.liebig@gmx.de>
-Modifications: Scaled to CHART dimensions, adjusted sim parameters, fixed
-               some geometry that becomes apparent with thin walls.
+Modifications by Adam Beardsley: Scaled to CHART dimensions, adjusted sim parameters, fixed
+               some geometry that becomes apparent with thin walls. Modified 2026.
 License: SPDX-License-Identifier: GPL-3.0-only; see LICENSE
 
 """
